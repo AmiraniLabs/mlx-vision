@@ -105,9 +105,3 @@ What it is not:
 - not a training framework
 - not a visionOS SDK
 - not a general multimedia library
-
-## Publishing
-
-This package is configured for PyPI Trusted Publishing from the
-`AmiraniLabs/mlx-vision` GitHub repository using
-`.github/workflows/publish.yml`.
