@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-vision"
+version = "0.1.0"
+description = "Image preprocessing and Apple Vision framework interop for MLX on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "AmiraniLabs" }
+]
+keywords = [
+  "mlx",
+  "vision",
+  "computer-vision",
+  "apple-silicon",
+  "image-processing",
+  "machine-learning",
+  "preprocessing",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+  "mlx>=0.29.0",
+  "numpy>=1.24",
+  "opencv-python>=4.8",
+]
+
+[project.optional-dependencies]
+vision = [
+  "pyobjc-framework-Vision>=10.0",
+  "pyobjc-framework-CoreImage>=10.0",
+  "pyobjc-framework-Quartz>=10.0",
+  "pyobjc-framework-Cocoa>=10.0",
+  "pyobjc-framework-CoreVideo>=10.0",
+]
+dev = [
+  "pytest>=8.0",
+  "build>=1.2.2",
+  "twine>=5.0.0",
+]
+all = [
+  "pyobjc-framework-Vision>=10.0",
+  "pyobjc-framework-CoreImage>=10.0",
+  "pyobjc-framework-Quartz>=10.0",
+  "pyobjc-framework-Cocoa>=10.0",
+  "pyobjc-framework-CoreVideo>=10.0",
+  "pytest>=8.0",
+  "build>=1.2.2",
+  "twine>=5.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/AmiraniLabs/mlx-vision"
+Repository = "https://github.com/AmiraniLabs/mlx-vision"
+Issues = "https://github.com/AmiraniLabs/mlx-vision/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
